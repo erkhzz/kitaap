@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Тесттер | Web жобалау</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Тест нәтижесінің визуалды стилі */
+    .q.correct { border-left: 5px solid #2ecc71 !important; background: rgba(46, 204, 113, 0.1) !important; }
+    .q.incorrect { border-left: 5px solid #e74c3c !important; background: rgba(231, 76, 60, 0.1) !important; }
+    .quizResultBox.ready { border: 2px solid var(--accent); transform: scale(1.02); transition: 0.3s; }
+  </style>
+</head>
+<body>
+<a class="skip" href="#content">Негізгі мазмұнға өту</a>
+
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">W</div>
+      <div>
+        <h1>Web жобалау</h1>
+        <p class="sub">Тесттер</p>
+      </div>
+    </div>
+    <nav aria-label="Негізгі мәзір">
+      <a class="navlink" href="index.html">Басты бет</a>
+      <a class="navlink" href="theory.html">Теориялық сабақтар</a>
+      <a class="navlink" href="tasks.html">Тапсырмалар</a>
+      <a class="navlink active" href="tests.html">Тесттер</a>
+      <a class="navlink" href="glossary.html">Глоссарий</a>
+      <a class="navlink" href="trainer.html">Тренажер</a>
+      <a class="navlink" href="feedback.html">Кері байланыс</a>
+      <a class="navlink" href="profile.html">Профиль</a>
+      <a class="navlink" href="author.html">Автор</a>
+    </nav>
+    <div class="profileContainer"></div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero">
+    <h2>Білімді тексеру</h2>
+    <p>
+      Әр сабақ бойынша 10 тест тапсырмасы берілген. Таңдағаннан кейін “Тексеру” батырмасын басыңыз.
+      Жауаптарыңыз сақталып тұрады және барлығын дұрыс тапқанда Профильдегі прогресс артады.
+    </p>
+  </section>
+
+  <section class="testsSplit" aria-label="Тесттер навигациясы">
+    <aside class="testsSidebar card">
+      <h3>Тесттер мәзірі</h3>
+      <p class="small">Сабақты таңдаңыз:</p>
+      <div class="testTopicNav">
+        <button class="testTopicBtn active" type="button" data-target="test-l1">1. HTML әзірлеу әдістері</button>
+        <button class="testTopicBtn" type="button" data-target="test-l2">2. Мәтінді форматтау</button>
+        <button class="testTopicBtn" type="button" data-target="test-l3">3. Кестелер құру</button>
+        <button class="testTopicBtn" type="button" data-target="test-l4">4. CSS негіздері</button>
+        <button class="testTopicBtn" type="button" data-target="test-l5">5. Мультимедиа</button>
+        <button class="testTopicBtn" type="button" data-target="test-l6">6. Скрипттер (JavaScript)</button>
+      </div>
+    </aside>
+
+    <div class="testPanels">
+      
+      <section class="card testPanel active" id="test-l1" data-test-panel="l1">
+        <div class="testPanelHead"><h3>1. HTML әзірлеу әдістері</h3></div>
+        <form class="quiz" data-quiz="l1" id="quiz-l1">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. Web-жобалау дегеніміз не?</p>
+                <label><input type="radio" name="l1q1" value="a"> Компьютерді жөндеу</label>
+                <label><input type="radio" name="l1q1" value="b"> Веб-сайт жасау процесі</label>
+                <label><input type="radio" name="l1q1" value="c"> Тек мәтін теру</label>
+                <label><input type="radio" name="l1q1" value="d"> Файлдарды сығу</label></div>
+              <div class="q" data-q="2"><p>2. Браузердің негізгі қызметі:</p>
+                <label><input type="radio" name="l1q2" value="a"> ОЖ орнату</label>
+                <label><input type="radio" name="l1q2" value="b"> Драйвер жаңарту</label>
+                <label><input type="radio" name="l1q2" value="c"> HTML-ді оқып көрсету</label>
+                <label><input type="radio" name="l1q2" value="d"> Процессорды үдету</label></div>
+              <div class="q" data-q="3"><p>3. Клиент — бұл:</p>
+                <label><input type="radio" name="l1q3" value="a"> Браузері бар құрылғы</label>
+                <label><input type="radio" name="l1q3" value="b"> Тек флешка</label>
+                <label><input type="radio" name="l1q3" value="c"> Кабель</label>
+                <label><input type="radio" name="l1q3" value="d"> Принтер</label></div>
+              <div class="q" data-q="4"><p>4. URL дегеніміз:</p>
+                <label><input type="radio" name="l1q4" value="a"> Ресурс мекенжайы</label>
+                <label><input type="radio" name="l1q4" value="b"> Суреттің өлшемі</label>
+                <label><input type="radio" name="l1q4" value="c"> Дизайн стилі</label>
+                <label><input type="radio" name="l1q4" value="d"> Марка</label></div>
+              <div class="q" data-q="5"><p>5. HTML нені қамтамасыз етеді?</p>
+                <label><input type="radio" name="l1q5" value="a"> Тек анимация</label>
+                <label><input type="radio" name="l1q5" value="b"> Веб-бет құрылымын</label>
+                <label><input type="radio" name="l1q5" value="c"> Тек түстерді</label>
+                <label><input type="radio" name="l1q5" value="d"> Дыбысты</label></div>
+              <div class="q" data-q="6"><p>6. CSS нені өзгертеді?</p>
+                <label><input type="radio" name="l1q6" value="a"> Дизайн мен безендіруді</label>
+                <label><input type="radio" name="l1q6" value="b"> URL-ді</label>
+                <label><input type="radio" name="l1q6" value="c"> Серверді</label>
+                <label><input type="radio" name="l1q6" value="d"> Жылдамдықты</label></div>
+              <div class="q" data-q="7"><p>7. JavaScript-тің рөлі:</p>
+                <label><input type="radio" name="l1q7" value="a"> Тек мәтін сақтау</label>
+                <label><input type="radio" name="l1q7" value="b"> Интерактив қосу</label>
+                <label><input type="radio" name="l1q7" value="c"> Компьютер жинау</label>
+                <label><input type="radio" name="l1q7" value="d"> Басу</label></div>
+              <div class="q" data-q="8"><p>8. Веб-бет қайда ашылады?</p>
+                <label><input type="radio" name="l1q8" value="a"> Word-та</label>
+                <label><input type="radio" name="l1q8" value="b"> Браузерде</label>
+                <label><input type="radio" name="l1q8" value="c"> Paint-та</label>
+                <label><input type="radio" name="l1q8" value="d"> Excel-де</label></div>
+              <div class="q" data-q="9"><p>9. Веб-бет пен веб-сайт айырмашылығы:</p>
+                <label><input type="radio" name="l1q9" value="a"> Сайт — жүйе, бет — оның бөлігі</label>
+                <label><input type="radio" name="l1q9" value="b"> Айырмашылығы жоқ</label>
+                <label><input type="radio" name="l1q9" value="c"> Бет — тек сурет</label>
+                <label><input type="radio" name="l1q9" value="d"> Сайт — флешка</label></div>
+              <div class="q" data-q="10"><p>10. Веб-жобалауда дұрыс реттілік:</p>
+                <label><input type="radio" name="l1q10" value="a"> JS → CSS → HTML</label>
+                <label><input type="radio" name="l1q10" value="b"> HTML → CSS → JS</label>
+                <label><input type="radio" name="l1q10" value="c"> CSS → HTML → JS</label>
+                <label><input type="radio" name="l1q10" value="d"> Тек CSS</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+      <section class="card testPanel" id="test-l2" data-test-panel="l2" hidden>
+        <div class="testPanelHead"><h3>2. Мәтінді форматтау</h3></div>
+        <form class="quiz" data-quiz="l2" id="quiz-l2">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. HTML құжатының дұрыс басталуы:</p>
+                <label><input type="radio" name="l2q1" value="a"> &lt;start&gt;</label>
+                <label><input type="radio" name="l2q1" value="b"> &lt;!doctype html&gt;</label>
+                <label><input type="radio" name="l2q1" value="c"> &lt;begin&gt;</label></div>
+              <div class="q" data-q="2"><p>2. Басты тақырып тегі:</p>
+                <label><input type="radio" name="l2q2" value="a"> &lt;p&gt;</label>
+                <label><input type="radio" name="l2q2" value="b"> &lt;h1&gt;</label>
+                <label><input type="radio" name="l2q2" value="c"> &lt;div&gt;</label></div>
+              <div class="q" data-q="3"><p>3. Сілтеме жасау тегі:</p>
+                <label><input type="radio" name="l2q3" value="a"> &lt;link&gt;</label>
+                <label><input type="radio" name="l2q3" value="b"> &lt;a&gt;</label>
+                <label><input type="radio" name="l2q3" value="c"> &lt;url&gt;</label></div>
+              <div class="q" data-q="4"><p>4. Сурет енгізу тегі:</p>
+                <label><input type="radio" name="l2q4" value="a"> &lt;pic&gt;</label>
+                <label><input type="radio" name="l2q4" value="b"> &lt;img&gt;</label>
+                <label><input type="radio" name="l2q4" value="c"> &lt;photo&gt;</label></div>
+              <div class="q" data-q="5"><p>5. Абзац тегі:</p>
+                <label><input type="radio" name="l2q5" value="a"> &lt;h3&gt;</label>
+                <label><input type="radio" name="l2q5" value="b"> &lt;p&gt;</label>
+                <label><input type="radio" name="l2q5" value="c"> &lt;span&gt;</label></div>
+              <div class="q" data-q="6"><p>6. Тізім (маркерлі) тегі:</p>
+                <label><input type="radio" name="l2q6" value="a"> &lt;ul&gt;</label>
+                <label><input type="radio" name="l2q6" value="b"> &lt;ol&gt;</label>
+                <label><input type="radio" name="l2q6" value="c"> &lt;li&gt;</label></div>
+              <div class="q" data-q="7"><p>7. &lt;head&gt; бөлімінде көбіне не болады?</p>
+                <label><input type="radio" name="l2q7" value="a"> Негізгі мәтін</label>
+                <label><input type="radio" name="l2q7" value="b"> meta, title, стильдер</label>
+                <label><input type="radio" name="l2q7" value="c"> Суреттер</label></div>
+              <div class="q" data-q="8"><p>8. Элементке class беру мысалы:</p>
+                <label><input type="radio" name="l2q8" value="a"> &lt;p css="a"&gt;</label>
+                <label><input type="radio" name="l2q8" value="b"> &lt;p idd="a"&gt;</label>
+                <label><input type="radio" name="l2q8" value="c"> &lt;p class="a"&gt;</label></div>
+              <div class="q" data-q="9"><p>9. Суретке балама мәтін қай атрибутта жазылады?</p>
+                <label><input type="radio" name="l2q9" value="a"> href</label>
+                <label><input type="radio" name="l2q9" value="b"> alt</label>
+                <label><input type="radio" name="l2q9" value="c"> type</label></div>
+              <div class="q" data-q="10"><p>10. &lt;body&gt; бөлімінде не орналасады?</p>
+                <label><input type="radio" name="l2q10" value="a"> Экранда көрінетін мазмұн</label>
+                <label><input type="radio" name="l2q10" value="b"> Сыртқы CSS файлы</label>
+                <label><input type="radio" name="l2q10" value="c"> Тек title</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+      <section class="card testPanel" id="test-l3" data-test-panel="l3" hidden>
+        <div class="testPanelHead"><h3>3. Кестелер құру</h3></div>
+        <form class="quiz" data-quiz="l3" id="quiz-l3">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. CSS не үшін қолданылады?</p>
+                <label><input type="radio" name="l3q1" value="a"> HTML-ді өшіру үшін</label>
+                <label><input type="radio" name="l3q1" value="b"> Дизайн/стиль беру үшін</label>
+                <label><input type="radio" name="l3q1" value="c"> Сервер құру үшін</label></div>
+              <div class="q" data-q="2"><p>2. Class селекторы қалай жазылады?</p>
+                <label><input type="radio" name="l3q2" value="a"> .box</label>
+                <label><input type="radio" name="l3q2" value="b"> #box</label>
+                <label><input type="radio" name="l3q2" value="c"> @box</label></div>
+              <div class="q" data-q="3"><p>3. Id селекторы:</p>
+                <label><input type="radio" name="l3q3" value="a"> .title</label>
+                <label><input type="radio" name="l3q3" value="b"> #title</label>
+                <label><input type="radio" name="l3q3" value="c"> $title</label></div>
+              <div class="q" data-q="4"><p>4. Box model құрамына кірмейді:</p>
+                <label><input type="radio" name="l3q4" value="a"> padding</label>
+                <label><input type="radio" name="l3q4" value="b"> url</label>
+                <label><input type="radio" name="l3q4" value="c"> border</label></div>
+              <div class="q" data-q="5"><p>5. Мәтін түсін өзгерту қасиеті:</p>
+                <label><input type="radio" name="l3q5" value="a"> color</label>
+                <label><input type="radio" name="l3q5" value="b"> font-size</label>
+                <label><input type="radio" name="l3q5" value="c"> border</label></div>
+              <div class="q" data-q="6"><p>6. Ішкі бос орын (элемент ішіндегі):</p>
+                <label><input type="radio" name="l3q6" value="a"> margin</label>
+                <label><input type="radio" name="l3q6" value="b"> padding</label>
+                <label><input type="radio" name="l3q6" value="c"> align</label></div>
+              <div class="q" data-q="7"><p>7. Сыртқы арақашықтық қасиеті:</p>
+                <label><input type="radio" name="l3q7" value="a"> margin</label>
+                <label><input type="radio" name="l3q7" value="b"> padding</label>
+                <label><input type="radio" name="l3q7" value="c"> font-weight</label></div>
+              <div class="q" data-q="8"><p>8. Flexbox көбіне не үшін тиімді?</p>
+                <label><input type="radio" name="l3q8" value="a"> Кодты қысқарту</label>
+                <label><input type="radio" name="l3q8" value="b"> Элементтерді орналастыру</label>
+                <label><input type="radio" name="l3q8" value="c"> Файлды сақтау</label></div>
+              <div class="q" data-q="9"><p>9. Дөңгелектеу қасиеті:</p>
+                <label><input type="radio" name="l3q9" value="a"> round</label>
+                <label><input type="radio" name="l3q9" value="b"> border-radius</label>
+                <label><input type="radio" name="l3q9" value="c"> smooth</label></div>
+              <div class="q" data-q="10"><p>10. Қаріп өлшемін өзгерту:</p>
+                <label><input type="radio" name="l3q10" value="a"> font-size</label>
+                <label><input type="radio" name="l3q10" value="b"> text-color</label>
+                <label><input type="radio" name="l3q10" value="c"> padding</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+      <section class="card testPanel" id="test-l4" data-test-panel="l4" hidden>
+        <div class="testPanelHead"><h3>4. CSS негіздері</h3></div>
+        <form class="quiz" data-quiz="l4" id="quiz-l4">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. JS не үшін қолданылады?</p>
+                <label><input type="radio" name="l4q1" value="a"> Тек бояу үшін</label>
+                <label><input type="radio" name="l4q1" value="b"> Логика қосу үшін</label>
+                <label><input type="radio" name="l4q1" value="c"> Сурет салу</label></div>
+              <div class="q" data-q="2"><p>2. DOM дегеніміз:</p>
+                <label><input type="radio" name="l4q2" value="a"> HTML объектілік моделі</label>
+                <label><input type="radio" name="l4q2" value="b"> Редактор</label>
+                <label><input type="radio" name="l4q2" value="c"> Интернет провайдер</label></div>
+              <div class="q" data-q="3"><p>3. Айнымалы жариялау мысалы:</p>
+                <label><input type="radio" name="l4q3" value="a"> color: red;</label>
+                <label><input type="radio" name="l4q3" value="b"> let a = 5;</label>
+                <label><input type="radio" name="l4q3" value="c"> #id { }</label></div>
+              <div class="q" data-q="4"><p>4. Оқиға (event) мысалы:</p>
+                <label><input type="radio" name="l4q4" value="a"> click</label>
+                <label><input type="radio" name="l4q4" value="b"> border</label>
+                <label><input type="radio" name="l4q4" value="c"> font-size</label></div>
+              <div class="q" data-q="5"><p>5. Элементті таңдау әдісі:</p>
+                <label><input type="radio" name="l4q5" value="a"> makeColor()</label>
+                <label><input type="radio" name="l4q5" value="b"> document.querySelector()</label>
+                <label><input type="radio" name="l4q5" value="c"> css.find()</label></div>
+              <div class="q" data-q="6"><p>6. Оқиға тыңдаушысы қалай қосылады?</p>
+                <label><input type="radio" name="l4q6" value="a"> addCss()</label>
+                <label><input type="radio" name="l4q6" value="b"> addEventListener()</label>
+                <label><input type="radio" name="l4q6" value="c"> setHTML()</label></div>
+              <div class="q" data-q="7"><p>7. Функция мысалы:</p>
+                <label><input type="radio" name="l4q7" value="a"> function hi(){}</label>
+                <label><input type="radio" name="l4q7" value="b"> h1 { }</label>
+                <label><input type="radio" name="l4q7" value="c"> &lt;img&gt;</label></div>
+              <div class="q" data-q="8"><p>8. Мәтінді өзгерту қасиеті:</p>
+                <label><input type="radio" name="l4q8" value="a"> padding</label>
+                <label><input type="radio" name="l4q8" value="b"> textContent</label>
+                <label><input type="radio" name="l4q8" value="c"> border</label></div>
+              <div class="q" data-q="9"><p>9. JS коды қайда жазылады?</p>
+                <label><input type="radio" name="l4q9" value="a"> Тек CSS файлына</label>
+                <label><input type="radio" name="l4q9" value="b"> &lt;script&gt; ішіне</label>
+                <label><input type="radio" name="l4q9" value="c"> Word-та</label></div>
+              <div class="q" data-q="10"><p>10. Батырма басылғанда әрекет ету:</p>
+                <label><input type="radio" name="l4q10" value="a"> HTML атрибуты</label>
+                <label><input type="radio" name="l4q10" value="b"> Оқиға (event) арқылы</label>
+                <label><input type="radio" name="l4q10" value="c"> URL</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+      <section class="card testPanel" id="test-l5" data-test-panel="l5" hidden>
+        <div class="testPanelHead"><h3>5. Мультимедиа</h3></div>
+        <form class="quiz" data-quiz="l5" id="quiz-l5">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. Сурет қою тегі:</p>
+                <label><input type="radio" name="l5q1" value="a"> &lt;image&gt;</label>
+                <label><input type="radio" name="l5q1" value="b"> &lt;img&gt;</label>
+                <label><input type="radio" name="l5q1" value="c"> &lt;pic&gt;</label></div>
+              <div class="q" data-q="2"><p>2. Сурет мекенжайы қай атрибутта жазылады?</p>
+                <label><input type="radio" name="l5q2" value="a"> link</label>
+                <label><input type="radio" name="l5q2" value="b"> src</label>
+                <label><input type="radio" name="l5q2" value="c"> href</label></div>
+              <div class="q" data-q="3"><p>3. Суретке балама мәтін (alt) не үшін керек?</p>
+                <label><input type="radio" name="l5q3" value="a"> Дизайн үшін</label>
+                <label><input type="radio" name="l5q3" value="b"> Қолжетімділікке</label>
+                <label><input type="radio" name="l5q3" value="c"> Бояу үшін</label></div>
+              <div class="q" data-q="4"><p>4. Видео басқару батырмаларын шығару:</p>
+                <label><input type="radio" name="l5q4" value="a"> play</label>
+                <label><input type="radio" name="l5q4" value="b"> controls</label>
+                <label><input type="radio" name="l5q4" value="c"> buttons</label></div>
+              <div class="q" data-q="5"><p>5. Видеоны дыбыссыз қосу:</p>
+                <label><input type="radio" name="l5q5" value="a"> silent</label>
+                <label><input type="radio" name="l5q5" value="b"> muted</label>
+                <label><input type="radio" name="l5q5" value="c"> no-audio</label></div>
+              <div class="q" data-q="6"><p>6. YouTube видеосын қалай енгізеді?</p>
+                <label><input type="radio" name="l5q6" value="a"> &lt;video&gt;</label>
+                <label><input type="radio" name="l5q6" value="b"> &lt;iframe&gt;</label>
+                <label><input type="radio" name="l5q6" value="c"> &lt;embed&gt;</label></div>
+              <div class="q" data-q="7"><p>7. Видео басталмас бұрынғы мұқаба:</p>
+                <label><input type="radio" name="l5q7" value="a"> cover</label>
+                <label><input type="radio" name="l5q7" value="b"> poster</label>
+                <label><input type="radio" name="l5q7" value="c"> image</label></div>
+              <div class="q" data-q="8"><p>8. Аудио файлды қосу тегі:</p>
+                <label><input type="radio" name="l5q8" value="a"> &lt;audio&gt;</label>
+                <label><input type="radio" name="l5q8" value="b"> &lt;sound&gt;</label>
+                <label><input type="radio" name="l5q8" value="c"> &lt;mp3&gt;</label></div>
+              <div class="q" data-q="9"><p>9. loop атрибуты не істейді?</p>
+                <label><input type="radio" name="l5q9" value="a"> Тоқтатады</label>
+                <label><input type="radio" name="l5q9" value="b"> Қайталайды</label>
+                <label><input type="radio" name="l5q9" value="c"> Жояды</label></div>
+              <div class="q" data-q="10"><p>10. Суреттің енін беру:</p>
+                <label><input type="radio" name="l5q10" value="a"> width="300"</label>
+                <label><input type="radio" name="l5q10" value="b"> w=300</label>
+                <label><input type="radio" name="l5q10" value="c"> size="300px"</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+      <section class="card testPanel" id="test-l6" data-test-panel="l6" hidden>
+        <div class="testPanelHead"><h3>6. Скрипттер (JavaScript)</h3></div>
+        <form class="quiz" data-quiz="l6" id="quiz-l6">
+          <div class="quizLayout">
+            <div class="quizQuestions">
+              <div class="q" data-q="1"><p>1. JS не үшін керек?</p>
+                <label><input type="radio" name="l6q1" value="a"> Дизайн беру</label>
+                <label><input type="radio" name="l6q1" value="b"> Интерактивтілік қосу</label>
+                <label><input type="radio" name="l6q1" value="c"> Мәтін жазу</label></div>
+              <div class="q" data-q="2"><p>2. Айнымалыны жариялау (өзгеретін):</p>
+                <label><input type="radio" name="l6q2" value="a"> const</label>
+                <label><input type="radio" name="l6q2" value="b"> let</label>
+                <label><input type="radio" name="l6q2" value="c"> set</label></div>
+              <div class="q" data-q="3"><p>3. Тұрақты айнымалы:</p>
+                <label><input type="radio" name="l6q3" value="a"> let</label>
+                <label><input type="radio" name="l6q3" value="b"> const</label>
+                <label><input type="radio" name="l6q3" value="c"> fix</label></div>
+              <div class="q" data-q="4"><p>4. "Сәлем" мәні қай деректер типіне жатады?</p>
+                <label><input type="radio" name="l6q4" value="a"> Number</label>
+                <label><input type="radio" name="l6q4" value="b"> String</label>
+                <label><input type="radio" name="l6q4" value="c"> Boolean</label></div>
+              <div class="q" data-q="5"><p>5. Логикалық (иә/жоқ) тип:</p>
+                <label><input type="radio" name="l6q5" value="a"> String</label>
+                <label><input type="radio" name="l6q5" value="b"> Boolean</label>
+                <label><input type="radio" name="l6q5" value="c"> Null</label></div>
+              <div class="q" data-q="6"><p>6. onclick оқиғасы қашан орындалады?</p>
+                <label><input type="radio" name="l6q6" value="a"> Бет жүктелгенде</label>
+                <label><input type="radio" name="l6q6" value="b"> Тышқанмен басқанда</label>
+                <label><input type="radio" name="l6q6" value="c"> Түймені жібергенде</label></div>
+              <div class="q" data-q="7"><p>7. HTML элементін ID арқылы табу әдісі:</p>
+                <label><input type="radio" name="l6q7" value="a"> document.find()</label>
+                <label><input type="radio" name="l6q7" value="b"> document.getElementById()</label>
+                <label><input type="radio" name="l6q7" value="c"> getTag()</label></div>
+              <div class="q" data-q="8"><p>8. console.log() не үшін керек?</p>
+                <label><input type="radio" name="l6q8" value="a"> Тек мәтін шығару</label>
+                <label><input type="radio" name="l6q8" value="b"> Консольге тексеру мәліметін шығару</label>
+                <label><input type="radio" name="l6q8" value="c"> Видео ойнату</label></div>
+              <div class="q" data-q="9"><p>9. JS коды қай тегке жазылады?</p>
+                <label><input type="radio" name="l6q9" value="a"> &lt;style&gt;</label>
+                <label><input type="radio" name="l6q9" value="b"> &lt;script&gt;</label>
+                <label><input type="radio" name="l6q9" value="c"> &lt;js&gt;</label></div>
+              <div class="q" data-q="10"><p>10. Шартты оператор:</p>
+                <label><input type="radio" name="l6q10" value="a"> for</label>
+                <label><input type="radio" name="l6q10" value="b"> if...else</label>
+                <label><input type="radio" name="l6q10" value="c"> function</label></div>
+              <div class="btnrow"><button class="btn primary" type="submit">Тексеру</button></div>
+            </div>
+            <aside class="quizResultBox"><h4>Нәтиже</h4><div class="resultCounts"></div></aside>
+          </div>
+        </form>
+      </section>
+
+    </div>
+  </section>
+
+  <div style="text-align: center; margin: 40px 0;">
+    <button id="restartAllTests" class="btn danger" style="padding: 12px 24px; font-size: 16px; width: 100%; max-width: 400px; cursor: pointer;">
+      🔄 Барлық тестті қайта бастау
+    </button>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 • Тесттер • “Web жобалау” онлайн оқулығы
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

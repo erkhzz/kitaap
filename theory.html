@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Теориялық сабақтар | Web жобалау</title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip" href="#content">Негізгі мазмұнға өту</a>
+<header>
+<div class="topbar">
+<div class="brand">
+<div aria-hidden="true" class="logo">W</div>
+<div>
+<h1>Web жобалау</h1>
+<p class="sub">Теориялық сабақтар</p>
+</div>
+</div>
+<nav aria-label="Негізгі мәзір">
+      <a class="navlink" href="index.html">Басты бет</a>
+      <a class="navlink active" href="theory.html">Теориялық сабақтар</a>
+      <a class="navlink" href="tasks.html">Тапсырмалар</a>
+      <a class="navlink" href="tests.html">Тесттер</a>
+      <a class="navlink" href="glossary.html">Глоссарий</a>
+      <a class="navlink" href="trainer.html">Тренажер</a>
+      <a class="navlink" href="feedback.html">Кері байланыс</a>
+      <a class="navlink" href="profile.html">Профиль</a>
+      <a class="navlink" href="author.html">Автор</a>
+</nav>
+<div class="profileContainer"></div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<h2>Теориялық бөлім</h2>
+<p>
+      Бұл бөлімде Web-жобалаудың 6 негізгі сабағы толық көлемде берілген. Әр сабақ тереңдетілген теориядан, өмірлік мысалдардан, түсіндірмелі кестелерден және бейнематериалдардан тұрады.
+    </p>
+<div class="slideshow" data-interval="4500" aria-label="Слайд-шоу">
+  <div class="slides">
+    <div class="slide">
+      <div class="slideTop">
+        <div class="slideTitle">1-қадам</div>
+        <div class="slideTag">HTML</div>
+      </div>
+      <p class="slideText">Сайттың іргетасы мен қабырғаларын қалаймыз. Тегтер — біздің кірпіштеріміз.</p>
+    </div>
+    <div class="slide">
+      <div class="slideTop">
+        <div class="slideTitle">2-қадам</div>
+        <div class="slideTag">CSS</div>
+      </div>
+      <p class="slideText">Сайтқа сән береміз. Түстер, қаріптер және Box Model (Қорап моделі) арқылы дизайн жасаймыз.</p>
+    </div>
+    <div class="slide">
+      <div class="slideTop">
+        <div class="slideTitle">3-қадам</div>
+        <div class="slideTag">JS</div>
+      </div>
+      <p class="slideText">Сайтқа жан бітіреміз. Қолданушының әрекеттеріне жауап беретін логика мен интерактив қосамыз.</p>
+    </div>
+  </div>
+  <div class="dots" aria-label="Слайдты таңдау"></div>
+</div>
+
+<div class="tipline">
+<span class="tip">📘 Мақсат: HTML + CSS + JS технологияларын терең түсіну</span>
+<span class="tip">🧩 Әр сабақта: толық теория + видео + код мысалдары</span>
+<span class="tip">🧠 Сабақ соңында тест тапсырып, білімді бекітуге болады</span>
+</div>
+</section>
+
+<section class="theorySplit" id="theorySplit">
+  <aside class="card theorySidebar" aria-label="Теориялық сабақ мәзірі">
+    <h3>Тақырыптар</h3>
+    <p class="small">Сол жақ мәзірден тақырыпты таңдаңыз. Таңдалған сабақ оң жақта ашылады.</p>
+    <div class="topicNav">
+      <button class="topicNavBtn active" type="button" data-target="l1">1. HTML әзірлеу әдістері</button>
+      <button class="topicNavBtn" type="button" data-target="l2">2. Мәтінді форматтау</button>
+      <button class="topicNavBtn" type="button" data-target="l3">3. Кестелер құру</button>
+      <button class="topicNavBtn" type="button" data-target="l4">4. CSS негіздері</button>
+      <button class="topicNavBtn" type="button" data-target="l5">5. Мультимедиа</button>
+      <button class="topicNavBtn" type="button" data-target="l6">6. Скрипттер (JavaScript)</button>
+    </div>
+  </aside>
+
+  <div class="theoryPanels">
+    
+    <section class="card lesson foldLesson" id="l1">
+      <details class="lessonDetails" open>
+        <summary>
+          <span class="lessonSummaryTitle">1. HTML веб-сайттарын әзірлеу әдістері</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: құрылымдау</span>
+            <span class="pill">Дағды: HTML қаңқасы мен Семантика</span>
+            </div>
+            
+            <h4>HTML дегеніміз не? (Үй салу аналогиясы)</h4>
+            <p class="small">
+                  <b>HTML (HyperText Markup Language)</b> – бұл гипермәтіндік белгілеу тілі. Веб-сайт жасауды кәдімгі үй салумен салыстырып көрейік. Үйді салмас бұрын оның іргетасын, қабырғаларын және шатырын тұрғызамыз. Сол сияқты, кез келген сайттың (мейлі ол қарапайым блог немесе күрделі интернет-дүкен болсын) негізгі "қаңқасы" HTML арқылы жасалады. HTML бағдарламалау тілі емес, ол браузерге (Google Chrome, Safari сияқты бағдарламаларға) ақпаратты қалай көрсету керектігін түсіндіретін <b>белгілеу тілі</b>.
+            </p>
+            <p class="small">
+                  HTML тілі <b>тегтерден (tags)</b> тұрады. Тегтерді үйдің кірпіштері деп елестетіңіз. Әр кірпіштің өз орны мен қызметі бар. Тегтер көбінесе жұппен келеді: ашылу тегі <code>&lt;tag&gt;</code> және жабылу тегі <code>&lt;/tag&gt;</code> (жабылу тегінде қиғаш сызық (слэш) болады). Ашылу мен жабылу тегінің ортасында біздің контентіміз (мәтін немесе сурет) орналасады.
+            </p>
+
+            <h4>Құжаттың негізгі құрылымы</h4>
+            <p class="small">
+                Барлық HTML құжаттары қатаң ережеге бағынады. Оның құрылымы адамның денесі сияқты: басы бар және денесі бар.
+            </p>
+            <ul class="small">
+                <li><code>&lt;!DOCTYPE html&gt;</code> – Ең бірінші жолға жазылады. Бұл браузерге "Мен заманауи HTML5 тілінде жазылған сайтпын, мені дұрыс оқы" деген бұйрық береді.</li>
+                <li><code>&lt;html lang="kk"&gt;</code> – Бұл бүкіл веб-бетті орап тұратын ең басты (түбірлік) тег. <code>lang="kk"</code> атрибуты сайттың қазақ тілінде екенін білдіреді (бұл аудармашы бағдарламалар мен іздеу жүйелеріне көмектеседі).</li>
+                <li><code>&lt;head&gt;</code> (Бас бөлімі) – Сайттың миы. Мұндағы ақпараттар сайт бетінде көрінбейді. Бірақ мұнда сайттың атауы <code>&lt;title&gt;</code>, қаріптер (шрифттер), CSS дизайндары және мета-деректер сақталады. Мета-деректер сайттың телефонда дұрыс ашылуын және қазақша әріптердің (Қ, Ң, Ғ, Ө) қатесіз шығуын қадағалайды.</li>
+                <li><code>&lt;body&gt;</code> (Дене бөлімі) – Қолданушының көзіне көрінетін барлық нәрсе осында жазылады. Мәтіндер, суреттер, батырмалар, кестелер мен видеолар — бәрі осы <code>&lt;body&gt;</code> тегінің ішінде болуы шарт.</li>
+            </ul>
+
+            <h4>Семантикалық тегтер (HTML5) деген не?</h4>
+            <p class="small">
+                Бұрынғы кезде веб-бағдарламашылар сайттың барлық бөлігін <code>&lt;div&gt;</code> деген әмбебап тегпен жасай беретін. Бірақ бұл іздеу жүйелеріне (Google) сайттың қай жерінде не тұрғанын түсінуге қиындық тудырды. Сондықтан HTML5 нұсқасында "семантикалық тегтер" (мағынасы бар тегтер) пайда болды:
+            </p>
+            <table class="tbl small" style="margin-top:10px;">
+                <tr><th>Тег атауы</th><th>Сайттағы қызметі</th></tr>
+                <tr><td><code>&lt;header&gt;</code></td><td>Сайттың ең жоғарғы бас бөлігі (логотип пен атауы тұратын жер).</td></tr>
+                <tr><td><code>&lt;nav&gt;</code></td><td>Навигация. Басқа беттерге өтетін сілтемелер мәзірі.</td></tr>
+                <tr><td><code>&lt;main&gt;</code></td><td>Сайттың ең басты контенті (мақала немесе өнімдер тізімі).</td></tr>
+                <tr><td><code>&lt;footer&gt;</code></td><td>Сайттың ең төменгі жағы (подвал). Авторлық құқық, контактілер жазылады.</td></tr>
+            </table>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- Заманауи HTML құрылымының мысалы --&gt;</span>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="kk"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Менің мектебім&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Абай атындағы орта мектеп&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;nav&gt;
+        &lt;a href="#"&gt;Басты бет&lt;/a&gt; | &lt;a href="#"&gt;Жаңалықтар&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;main&gt;
+        &lt;p&gt;Біздің мектепке қош келдіңіздер! Бұл жерде ең басты ақпараттар орналасады.&lt;/p&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+        &lt;p&gt;Барлық құқықтар қорғалған © 2026&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </div>
+            </figure>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: HTML негіздері</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/4FFgH2P3mDs?si=Vig2D7nzgK4ACBZS" allowfullscreen loading="lazy" title="HTML деген не?"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> HTML тілінің негіздері, тегтер мен құрылымы туралы толық түсініктеме.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l1">Тестке өту</a>
+          <span class="small">(1-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="l2">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">2. Мәтінді форматтау және Блоктық элементтер</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: контент қосу</span>
+            <span class="pill">Дағды: Типография және ерекшелеу</span>
+            </div>
+            
+            <h4>Блоктық (Block) және Жолдық (Inline) элементтер</h4>
+            <p class="small">
+                  Мәтінмен жұмыс жасамас бұрын, HTML-дегі барлық элементтердің екі үлкен топқа бөлінетінін түсіну маңызды. Бұл олардың экранда қалай орналасатынын шешеді:
+            </p>
+            <ul class="small">
+                <li><b>Блоктық элементтер (Block-level):</b> Олар браузердің бүкіл енін (солдаң оңға дейін 100%) алып жатады. Өзінен кейін келетін кез келген мәтін немесе элемент міндетті түрде <b>жаңа жолдан</b> басталады. Мысалы: <code>&lt;p&gt;</code> (абзац), <code>&lt;h1&gt;...&lt;h6&gt;</code> (тақырыптар), <code>&lt;div&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>.</li>
+                <li><b>Жолдық элементтер (Inline-level):</b> Олар жаңа жолға түспейді, тек өз ішіндегі мәтіннің көлеміндей ғана кішкентай орын алады. Олар сөйлемнің ішіндегі бір сөзді немесе әріпті өзгертуге арналған. Мысалы: <code>&lt;span&gt;</code>, <code>&lt;a&gt;</code> (сілтеме), <code>&lt;strong&gt;</code>, <code>&lt;img&gt;</code>.</li>
+            </ul>
+
+            <h4>Тақырыптар иерархиясы</h4>
+            <p class="small">
+                HTML-де 6 деңгейлі тақырып бар: <code>&lt;h1&gt;</code> (ең үлкені) тегінен бастап, <code>&lt;h6&gt;</code> (ең кішісі) тегіне дейін.
+                <b>Маңызды ереже:</b> Бір веб-бетте (мысалы, "Басты бетте") <code>&lt;h1&gt;</code> тегі тек 1 рет қана қолданылуы керек! Ол кітаптың мұқабасындағы бас тақырып сияқты. Ал <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code> тегтері кітаптың ішіндегі тараулар мен бөлімшелер сияқты бірнеше рет қолданыла береді.
+            </p>
+
+            <h4>Мәтінді визуалды және семантикалық ерекшелеу</h4>
+            <p class="small">
+                Мәтінді қалың (жирный) немесе көлбеу (курсив) етудің екі түрлі жолы бар.
+                Бұрын <code>&lt;b&gt;</code> (bold) және <code>&lt;i&gt;</code> (italic) тегтері қолданылатын. Бірақ қазіргі стандарттар бойынша олардың орнына <code>&lt;strong&gt;</code> және <code>&lt;em&gt;</code> тегтерін қолданған дұрыс. Неге?
+                Өйткені көзі нашар көретін адамдар экранды дауыстап оқитын бағдарламаларды (Screen Readers) қолданады. Бұл бағдарламалар <code>&lt;b&gt;</code> тегін жай ғана оқып шықса, <code>&lt;strong&gt;</code> тегін көргенде даусын қатайтып, ерекшелеп, маңызды екенін білдіріп оқиды. Бұл <b>қолжетімділік (accessibility)</b> деп аталады.
+            </p>
+
+            <table class="tbl small" style="margin-top:10px;">
+                <tr><th>Тег</th><th>Қызметі мен мағынасы</th><th>Браузердегі көрінісі</th></tr>
+                <tr><td><code>&lt;mark&gt;</code></td><td>Мәтінді маркермен сызғандай сары фонмен ерекшелейді. Назар аудару үшін өте тиімді.</td><td><mark style="background-color: #f1c40f; color: #0b1220; padding: 0 4px; border-radius: 3px;">Есте сақтаңыз!</mark></td></tr>
+                <tr><td><code>&lt;blockquote&gt;</code></td><td>Басқа автордан немесе кітаптан алынған үлкен дәйексөз (цитата). Браузер оны екі жағынан шегініс жасап көрсетеді.</td><td>Бөлек абзац болып тұрады.</td></tr>
+                <tr><td><code>&lt;sub&gt; / &lt;sup&gt;</code></td><td>Төменгі (subscript) және жоғарғы (superscript) индекс. Химия мен математика формулаларына қажет.</td><td>H<sub>2</sub>O, X<sup>2</sup> + Y<sup>2</sup></td></tr>
+                <tr><td><code>&lt;del&gt;</code></td><td>Жойылып кеткен немесе ескірген ақпарат. Мәтіннің үстін сызып тастайды.</td><td>Ескі баға: <del>5000 тг</del></td></tr>
+            </table>
+
+            <h4>Ішіне салынған тізімдер (Nested lists)</h4>
+            <p class="small">
+                Біз <code>&lt;ul&gt;</code> (нүктелі) және <code>&lt;ol&gt;</code> (нөмірленген) тізімдерді білеміз. Оқулықтар мен мақалаларда күрделі құрылым жасау үшін бір тізімнің ішіне екінші тізімді салуға болады. Ол үшін жаңа тізімді міндетті түрде <code>&lt;li&gt;</code> тегінің ішіне жазу керек.
+            </p>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- Күрделі форматтау және тізім мысалы --&gt;</span>
+&lt;h3&gt;Ғылыми фактілер:&lt;/h3&gt;
+&lt;blockquote&gt;
+    &lt;p&gt;Альберт Эйнштейннің әйгілі формуласы: &lt;mark&gt;E = mc&lt;sup&gt;2&lt;/sup&gt;&lt;/mark&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h4&gt;Информатика кабинетінің ережелері:&lt;/h4&gt;
+&lt;ol&gt;
+    &lt;li&gt;Жұмыс орнын дайындау&lt;/li&gt;
+    &lt;li&gt;Қауіпсіздік техникасын сақтау:
+        &lt;ul&gt;
+            &lt;li&gt;Сымдарға қол тигізбеу&lt;/li&gt;
+            &lt;li&gt;Сусын ішпеу&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Мұғалімнің рұқсатымен компьютерді қосу&lt;/li&gt;
+&lt;/ol&gt;</pre>
+            </div>
+            </figure>
+
+            <div class="mini-demo">
+                <div class="row"><b>Браузердегі көрінісі:</b></div>
+                <div class="out">
+                    <h3 style="margin-top:0;">Ғылыми фактілер:</h3>
+                    <blockquote style="border-left: 4px solid rgba(127,176,255,.5); margin-left: 0; padding-left: 15px;">
+                        <p style="margin: 0;">Альберт Эйнштейннің әйгілі формуласы: <mark style="background-color: #f1c40f; color: #0b1220; padding: 0 4px; border-radius: 3px;">E = mc<sup>2</sup></mark></p>
+                    </blockquote>
+                    <h4 style="margin-top: 15px;">Информатика кабинетінің ережелері:</h4>
+                    <ol style="margin-bottom: 0;">
+                        <li>Жұмыс орнын дайындау</li>
+                        <li>Қауіпсіздік техникасын сақтау:
+                            <ul>
+                                <li>Сымдарға қол тигізбеу</li>
+                                <li>Сусын ішпеу</li>
+                            </ul>
+                        </li>
+                        <li>Мұғалімнің рұқсатымен компьютерді қосу</li>
+                    </ol>
+                </div>
+            </div>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: HTML мәтін форматтау</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/PhzziDdxbIY?si=C0-22IFIqb4Z2TeR" allowfullscreen loading="lazy" title="HTML мәтін форматтау"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> Тақырыптар, абзацтар, ерекшелеу тегтері және тізімдермен практикалық жұмыс.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l2">Тестке өту</a>
+          <span class="small">(2-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="l3">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">3. Кестелер (Tables) құру логикасы</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: ақпаратты реттеу</span>
+            <span class="pill">Дағды: Күрделі Table құрылымы</span>
+            </div>
+            
+            <h4>Кестелердің тарихы және қазіргі рөлі</h4>
+            <p class="small">
+                  HTML-дің алғашқы жылдарында веб-бағдарламашылар сайттың бүкіл дизайнын кестелер (Tables) арқылы жасайтын. Мысалы, сайттың сол жақ бағанында мәзір, оң жағында мақала тұрсын деп, үлкен көрінбейтін кесте сызатын. Бірақ бұл өте қате тәсіл еді. Қазіргі заманда кестелер <b>тек қана деректерді (мәліметтерді, сандарды, тізімдерді) көрсету үшін</b> қолданылады. Дизайн жасау үшін CSS қолданылуы тиіс.
+            </p>
+
+            <h4>Кестенің күрделі және дұрыс құрылымы</h4>
+            <p class="small">
+                  Егер кестеміз өте үлкен болса (мысалы, мектептегі барлық оқушылардың бағалар журналы), оны логикалық үш бөлікке бөлген өте тиімді:
+            </p>
+            <ul class="small">
+                <li><code>&lt;caption&gt;</code> – Кестенің тақырыбы. Ол кестенің ең жоғарғы жағында жазылады (мәтін ортаға тураланып тұрады).</li>
+                <li><code>&lt;thead&gt;</code> – Кестенің <b>бас жағы</b> (Table Head). Мұнда бағандардың атаулары (<code>&lt;th&gt;</code>) орналасады.</li>
+                <li><code>&lt;tbody&gt;</code> – Кестенің <b>негізгі денесі</b> (Table Body). Барлық нақты ақпараттар, сандар мен есімдер осы бөліктің ішіндегі <code>&lt;td&gt;</code> ұяшықтарында жазылады.</li>
+                <li><code>&lt;tfoot&gt;</code> – Кестенің <b>төменгі жағы</b> (Table Foot). Көбінесе бухгалтерлік есептерде "Қорытынды", "Барлығы қанша сома" деген сияқты нәтижелерді шығару үшін қолданылады.</li>
+            </ul>
+
+            <h4>Ұяшықтарды біріктіру: Colspan және Rowspan</h4>
+            <p class="small">
+                Кестемен жұмыс істегендегі ең қиын, бірақ ең қызықты бөлім — ұяшықтарды біріктіру. Оны Word бағдарламасындағы "Объединить ячейки" функциясымен салыстыруға болады.
+            </p>
+            <p class="small">
+                <b>1. colspan (Көлденең біріктіру):</b> Бұл атрибут <i>бағандарды (columns)</i> біріктіреді. Егер <code>&lt;td colspan="3"&gt;</code> деп жазсақ, сол ұяшық оңға қарай 3 бағанның орнын жалғыз өзі алып жатады. (Мысалы, сабақ кестесінде 3 сабақ қатарынан бір пән болса).
+            </p>
+            <p class="small">
+                <b>2. rowspan (Тігінен біріктіру):</b> Бұл атрибут <i>қатарларды (rows)</i> біріктіреді. Егер <code>&lt;td rowspan="2"&gt;</code> деп жазсақ, ол ұяшық төмен қарай 2 жолдың орнын алып жатады. (Мысалы, дүйсенбі және сейсенбі күндерін бір ортақ шараға біріктіргенде).
+            </p>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- Күрделі кесте мысалы --&gt;</span>
+&lt;table style="width: 100%; border-collapse: collapse;"&gt;
+    &lt;caption&gt;&lt;h3&gt;10 "А" сыныбының сабақ кестесі&lt;/h3&gt;&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Күн&lt;/th&gt;
+            &lt;th&gt;1-сабақ&lt;/th&gt;
+            &lt;th&gt;2-сабақ&lt;/th&gt;
+            &lt;th&gt;3-сабақ&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th rowspan="2"&gt;Дүйсенбі&lt;/th&gt;
+            &lt;td&gt;Математика&lt;/td&gt;
+            &lt;td&gt;Қазақ тілі&lt;/td&gt;
+            &lt;td&gt;Тарих&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td colspan="3" style="text-align:center;"&gt;Жалпы мектепішілік жиналыс&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+            </div>
+            </figure>
+
+            <div class="mini-demo">
+                <div class="row"><b>Браузердегі көрінісі:</b></div>
+                <div class="out" style="overflow-x:auto;">
+                    <table style="width:100%; border-collapse: collapse; text-align: left; border: 1px solid rgba(127,176,255,.3);">
+                        <caption><h4 style="margin: 5px 0;">10 "А" сыныбының сабақ кестесі</h4></caption>
+                        <thead style="background-color: rgba(50,84,222,.2);">
+                            <tr>
+                                <th style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">Күн</th>
+                                <th style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">1-сабақ</th>
+                                <th style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">2-сабақ</th>
+                                <th style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">3-сабақ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th rowspan="2" style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">Дүйсенбі</th>
+                                <td style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">Математика</td>
+                                <td style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">Қазақ тілі</td>
+                                <td style="padding: 8px; border: 1px solid rgba(127,176,255,.2);">Тарих</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" style="text-align:center; padding: 8px; background: rgba(127,176,255,.1); border: 1px solid rgba(127,176,255,.2);">Жалпы мектепішілік жиналыс (Барлығына ортақ)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: HTML Кестелер құпиясы</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/YdUb_MjYPrg?si=f8g9mi1irYiiN11h" allowfullscreen loading="lazy" title="HTML Tables"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> Кестелерді құру, <code>thead/tbody</code> қолдану және <code>colspan/rowspan</code> арқылы ұяшықтарды біріктіру.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l3">Тестке өту</a>
+          <span class="small">(3-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="l4">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">4. CSS (Каскадты стильдер кестесі) негіздері</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: дизайн</span>
+            <span class="pill">Дағды: стиль беру, Box Model, Селекторлар</span>
+            </div>
+            
+            <h4>CSS дегеніміз не және ол неге "Каскадты"?</h4>
+            <p class="small">
+                  Егер HTML сайттың қаңқасы (сүйегі) болса, <b>CSS (Cascading Style Sheets)</b> – оның киімі, терісі мен сәні. CSS арқылы біз қарапайым ақ-қара мәтінді әдемі, түрлі-түсті, заманауи дизайнға айналдырамыз. CSS-тің ең басты ережесі оның атауында жатыр: "Каскадты". Бұл су сарқырамасы (каскад) сияқты жоғарыдан төмен қарай ағады деген сөз. Егер сіз бір элементке кодтың басында "қызыл түс" беріп, кодтың соңында "көк түс" берсеңіз, браузер ең соңғы жазылған бұйрықты (көк түсті) орындайды. Соңғы жазылған ереже жеңеді!
+            </p>
+
+            <h4>Селекторлар: Элементті қалай табамыз?</h4>
+            <p class="small">
+                CSS-те біз <b>селектор</b> арқылы қай HTML тегін өзгертетінімізді көрсетеміз. Оның негізгі 3 түрі бар:
+            </p>
+            <ul class="small">
+                <li><b>Тег атауы бойынша:</b> <code>h1 { color: red; }</code>. Бұл сайттағы барлық <code>&lt;h1&gt;</code> тақырыптарын қызыл қылады. Барлығына бірдей әсер етеді.</li>
+                <li><b>Класс бойынша (Class):</b> Көбінесе элементтерге ат береміз: <code>&lt;p class="qizil-matin"&gt;</code>. CSS-те кластың алдына міндетті түрде <b>нүкте (.)</b> қойылады: <code>.qizil-matin { font-size: 20px; }</code>. Бір класты бірнеше элементке беруге болады (мысалы, бірнеше батырманың дизайны бірдей болуы үшін).</li>
+                <li><b>ID бойынша:</b> Бұл элементтің жеке паспорты сияқты. Бір бетте бір ID тек 1 рет қана кездесуі керек. <code>&lt;div id="basty-blok"&gt;</code>. CSS-те ID-дің алдына <b>тор ( # )</b> қойылады: <code>#basty-blok { background: gray; }</code>.</li>
+            </ul>
+
+            <h4>Ең маңызды тақырып: Box Model (Қорап моделі)</h4>
+            <p class="small">
+                  Сайттың дизайнын жасаған кездегі ең басты алтын ереже: <b>Сайттағы кез келген элемент көзге көрінбейтін төртбұрышты қораптың (Box) ішінде тұрады.</b> Барлық өлшемдер осы қорапқа негізделеді. Қорап 4 қабаттан тұрады:
+            </p>
+            <ol class="small">
+                <li><b>Content (Мазмұн):</b> Элементтің дәл өзі (мәтін немесе сурет). Біз оның енін (<code>width</code>) және биіктігін (<code>height</code>) береміз.</li>
+                <li><b>Padding (Ішкі шегініс):</b> Бұл контент пен қабырға (шекара) арасындағы бос кеңістік. Қыста киетін куртканың ішіндегі мақта сияқты, ол элементтің ішін керіп, кеңейтеді.</li>
+                <li><b>Border (Шекара/Жақтау):</b> Элементтің айналасындағы нақты сызық. Оның қалыңдығын, түсін, түрін (үзік сызық, тұтас сызық) өзгертуге болады.</li>
+                <li><b>Margin (Сыртқы шегініс):</b> Бұл элементтің басқа элементтерден (көршілерінен) қаншалықты қашық тұру керектігін көрсетеді. Бұл адамдар арасындағы "жеке кеңістік" сияқты.</li>
+            </ol>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- Box Model мысалы --&gt;</span>
+&lt;style&gt;
+    .box-model-demo {
+        width: 300px;             /* 1. Контенттің ені */
+        padding: 20px;            /* 2. Ішкі шегініс (мәтін мен шекара арасы кеңиді) */
+        border: 5px solid #2980b9;/* 3. Шекара (5 пиксель, тұтас сызық, көк түс) */
+        margin: 30px auto;        /* 4. Сыртқы шегініс (басқалардан алыстатады, auto - ортаға қояды) */
+        background-color: #ecf0f1;/* Фон түсі */
+        text-align: center;       /* Мәтінді ортаға туралау */
+        border-radius: 15px;      /* Бұрыштарын дөңгелету */
+        color: #333;              /* Мәтін түсі қарайтылған */
+    }
+&lt;/style&gt;
+
+&lt;div class="box-model-demo"&gt;
+    &lt;h3 style="margin:0; color:#2980b9;"&gt;Сәлем, CSS!&lt;/h3&gt;
+    &lt;p&gt;Бұл Box Model қағидасымен жасалған элемент.&lt;/p&gt;
+&lt;/div&gt;</pre>
+            </div>
+            </figure>
+            
+            <div class="mini-demo">
+                <div class="row"><b>Браузердегі көрінісі:</b></div>
+                <div class="out" style="background:transparent; border:none; padding: 0;">
+                    <div style="width: 100%; max-width: 300px; padding: 20px; border: 5px solid #2980b9; margin: 20px auto; background-color: #ecf0f1; text-align: center; border-radius: 15px; color:#333; box-sizing: border-box;">
+                        <h3 style="margin:0; color:#2980b9;">Сәлем, CSS!</h3>
+                        <p style="margin-top: 10px;">Бұл Box Model қағидасымен жасалған элемент.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: CSS және Box Model</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/27beS3d6XXQ?si=TgGohr4BybYCQE_N" allowfullscreen loading="lazy" title="CSS Tutorial"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> CSS стильдері, каскадтылық заңы, түстер (HEX/RGB) және Box Model (Padding, Margin, Border) туралы толық нұсқаулық.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l4">Тестке өту</a>
+          <span class="small">(4-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="l5">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">5. Мультимедиа және Iframe енгізу</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: визуалдау</span>
+            <span class="pill">Дағды: медиа файлдарды және сыртқы контентті қосу</span>
+            </div>
+            
+            <h4>Суреттерді оңтайландыру және инклюзивтілік</h4>
+            <p class="small">
+                  Сайтқа сурет қосу үшін <code>&lt;img&gt;</code> тегі қолданылады. Оның жабылу сыңары жоқ.
+                  Бұл тегтің ең маңызды атрибуты — <b><code>alt</code> (альтернативті мәтін)</b>. Көптеген адамдар бұған мән бермейді, бірақ ол өте маңызды! Неге?
+                  Біріншіден, интернет нашар болып сурет ашылмай қалса, оның орнында осы мәтін шығады. Екіншіден, зағип (көзі нашар көретін) жандар сайтты "Экран оқушы" (Screen Reader) бағдарламасы арқылы тыңдайды. Бағдарлама суретті көре алмайды, бірақ <code>alt</code> ішіндегі мәтінді дауыстап оқып береді. Бұл сапалы веб-жобалаудың (инклюзивтіліктің) басты белгісі.
+            </p>
+            <p class="small">
+                  Сондай-ақ, суреттің көлемі (МБ) өте үлкен болмауын қадағалаңыз. Ауыр суреттер сайттың ашылу жылдамдығын баяулатады, ал баяу сайттарды қолданушылар бірден жауып тастайды.
+            </p>
+
+            <h4>Видео (&lt;video&gt;) және Аудио (&lt;audio&gt;) тегтері</h4>
+            <p class="small">
+                  HTML5 стандарты шыққанға дейін сайтқа видео қосу үлкен проблема болатын (арнайы Flash плеерлер қажет еді). Қазір бұл өте қарапайым. Бұл тегтердің мынадай арнайы атрибуттары бар:
+            </p>
+            <ul class="small">
+                <li><code>controls</code> – қолданушыға видеоны ойнату (play), тоқтату (pause), дыбысын реттеу батырмаларын шығарып береді. Бұл міндетті түрде керек.</li>
+                <li><code>autoplay</code> – сайт ашылғанда видео автоматты түрде қосылады. Бірақ, адамдарды шошытпау үшін қазіргі браузерлер (Chrome, Safari) дыбысы бар видеоларға автоматты түрде ойнауға тыйым салған. Сондықтан оны <code>muted</code> (дыбыссыз) атрибутымен бірге қолдану керек.</li>
+                <li><code>loop</code> – видео немесе аудио біткен соң, тоқтамай қайтадан басынан басталады.</li>
+                <li><code>poster="suqet.jpg"</code> – видео басталмас бұрын көрініп тұратын алғашқы мұқаба (заставка).</li>
+            </ul>
+
+            <h4>Iframe: Басқа сайтты өз сайтымызға шақыру</h4>
+            <p class="small">
+                Сайтымызға көлемді видеоларды (мысалы, 1 сағаттық сабақ) тікелей жүктесек, сервер толып кетеді. Сондықтан біз видеоны YouTube-ке салып, ал өз сайтымызға тек оның "айнасын" (көрінісін) <code>&lt;iframe&gt;</code> тегі арқылы қоямыз. 
+                Iframe (inline frame) – бұл сіздің сайтыңыздың ішінде ашылған кішкене "басқа терезе". Бұл арқылы YouTube видеоларын, Google Maps карталарын немесе басқа да виджеттерді оңай енгізуге болады.
+            </p>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- Iframe және Мультимедиа мысалы --&gt;</span>
+&lt;h3&gt;Біздің мектептің орналасқан жері:&lt;/h3&gt;
+&lt;!-- Google Maps картасын iframe арқылы қосу --&gt;
+&lt;iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18..." 
+    width="100%" height="300" 
+    style="border:0; border-radius: 10px;" 
+    allowfullscreen="" loading="lazy"&gt;
+&lt;/iframe&gt;
+
+&lt;h3&gt;Қоңырау үні:&lt;/h3&gt;
+&lt;audio controls loop&gt;
+    &lt;source src="school-bell.mp3" type="audio/mpeg"&gt;
+    Сіздің браузеріңіз аудионы қолдамайды.
+&lt;/audio&gt;</pre>
+            </div>
+            </figure>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: Мультимедиамен жұмыс</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/Ov13xmnwZ2o?si=BRenCwigEy32GyRv" allowfullscreen loading="lazy" title="HTML Images, Audio, and Video"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> Сайтқа сурет, аудио файлдар мен видео плеерлерді (Iframe қоса) дұрыс енгізу жолдары.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l5">Тестке өту</a>
+          <span class="small">(5-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="l6">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">6. Скрипттер пайдалану (JavaScript логикасы)</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="meta">
+            <span class="pill">Нәтиже: интерактив</span>
+            <span class="pill">Дағды: бағдарламалау логикасы және DOM-мен жұмыс</span>
+            </div>
+            
+            <h4>JavaScript: Сайттың миы мен бұлшықеті</h4>
+            <p class="small">
+                  Егер HTML сайттың қаңқасы, ал CSS оның сыртқы келбеті (бояуы) болса, <b>JavaScript (JS) – бұл сайттың жүйке жүйесі мен бұлшық еттері</b>. Тек HTML мен CSS қолдансақ, сайтымыз әдемі, бірақ ешқандай қимылсыз қуыршақ сияқты болады. JS сол қуыршаққа "жан бітіреді". 
+                  Бұл тіл арқылы сайт қолданушымен нақты уақыт режимінде "сөйлеседі": түймені басқанда терезенің ашылуы, парольдің дұрыс-бұрыстығын тексеру, түрлі ойындар, интерактивті тесттер (сіздер шешіп жүрген тесттер сияқты) – осының бәрі тікелей JavaScript-тің жұмысы.
+            </p>
+
+            <h4>Айнымалылар және Деректер типтері</h4>
+            <p class="small">
+                  JavaScript-те (және жалпы бағдарламалауда) ақпараттарды сақтау үшін <b>айнымалылар (variables)</b> қолданылады. Айнымалыны ішіне зат салатын "қорапша" деп елестетіңіз. Ол қорапшаларды <code>let</code> (мәні өзгеретін болса) немесе <code>const</code> (мәні ешқашан өзгермейтін тұрақты болса) деген сөздер арқылы жасаймыз. Ол қорапшалардың ішіне әртүрлі <b>деректер типін</b> салуға болады:
+            </p>
+            <ul class="small">
+                <li><b>String (Мәтін):</b> Міндетті түрде тырнақшаның ішінде жазылады. Мысалы: <code>let oqushyAty = "Асан";</code></li>
+                <li><b>Number (Сан):</b> Кәдімгі сандар (бүтін немесе бөлшек). Тырнақшасыз жазылады. Олармен математикалық амалдар (қосу, көбейту) жасауға болады. Мысалы: <code>let jas = 15;</code></li>
+                <li><b>Boolean (Логикалық):</b> Тек қана екі мәні болады — <code>true</code> (ақиқат/иә) немесе <code>false</code> (жалған/жоқ). Сұрақтарға жауап беру үшін керек. Мысалы: <code>let sabaqBittiMe = false;</code></li>
+            </ul>
+
+            <h4>DOM (Document Object Model) және Оқиғалар (Events)</h4>
+            <p class="small">
+                Браузер HTML кодын оқыған кезде, оны үлкен "Ағашқа" айналдырады. Бұл ағашты <b>DOM</b> деп атаймыз. JavaScript осы ағаштың бұтақтарын (тегтерін) өте жақсы көре алады. Ол кез келген тегті тауып алып (мысалы, <code>document.getElementById("tuyma")</code> бұйрығы арқылы), оның ішіндегі мәтінді, түсін, өлшемін лезде өзгертіп жібере алады.
+            </p>
+            <p class="small">
+                Бірақ JavaScript бұл өзгерістерді қашан жасау керек екенін қайдан біледі? Ол үшін <b>Оқиғалар (Events)</b> бар. Оқиға — бұл қолданушының сайтта жасаған әрекеті. 
+                Мысалы: <code>onclick</code> (тышқанмен шерткенде), <code>onmouseover</code> (тышқанды үстіне апарғанда), <code>onkeydown</code> (пернетақтада түймені басқанда). Біз JS-ке: "Егер қолданушы мына батырмаға <i>onclick</i> жасаса, мына мәтінді өзгерт" деп бұйрық береміз.
+            </p>
+
+            <figure class="figure" style="margin-top:12px;">
+            <div class="svgwrap">
+<pre style="margin:0"><span class="dim">&lt;!-- JavaScript интерактивінің мысалы --&gt;</span>
+&lt;!-- 1. Экрандағы көрінетін элементтер (HTML) --&gt;
+&lt;h3 id="naticzhe"&gt;Ұпай: 0&lt;/h3&gt;
+&lt;button onclick="upayQosu()"&gt;Ұпай қосу +1&lt;/button&gt;
+&lt;button onclick="upayAzytu()"&gt;Азайту -1&lt;/button&gt;
+
+&lt;!-- 2. Логика (JavaScript) --&gt;
+&lt;script&gt;
+    // Айнымалы құрамыз (бастапқы мәні 0)
+    let upay = 0;
+
+    // Ұпай қосатын функция
+    function upayQosu() {
+        upay = upay + 1; // 1-ге арттырамыз
+        // HTML-дегі h3 тегінің ішіндегі мәтінді жаңартамыз
+        document.getElementById("naticzhe").innerText = "Ұпай: " + upay;
+    }
+
+    // Ұпайды азайтатын функция
+    function upayAzytu() {
+        if (upay &gt; 0) { // Егер ұпай 0-ден үлкен болса ғана азайтамыз (минусқа кетпес үшін)
+            upay = upay - 1;
+            document.getElementById("naticzhe").innerText = "Ұпай: " + upay;
+        }
+    }
+&lt;/script&gt;</pre>
+            </div>
+            </figure>
+
+            <div class="mini-demo">
+                <div class="row"><b>Интерактивті тәжірибе:</b> Логикалық скрипт (Жарықты қосу/өшіру)</div>
+                <div class="out" style="padding: 20px; text-align: center;">
+                    <div id="bulb" style="font-size: 60px; margin-bottom: 15px; transition: all 0.3s ease;">🌑</div>
+                    <button class="btn primary" onclick="document.getElementById('bulb').innerHTML = '🌕'; document.getElementById('bulb').style.filter = 'drop-shadow(0px 0px 25px #f1c40f)'; document.getElementById('bulb').style.transform = 'scale(1.1)';">Жарықты қосу</button>
+                    <button class="btn" style="margin-left: 10px;" onclick="document.getElementById('bulb').innerHTML = '🌑'; document.getElementById('bulb').style.filter = 'none'; document.getElementById('bulb').style.transform = 'scale(1)';">Өшіру</button>
+                </div>
+            </div>
+
+            <h4 style="margin-top:16px;">Бейнесабақ: JavaScript-ке кіріспе</h4>
+            <div class="figure">
+                <div class="ratio">
+                    <iframe src="https://www.youtube.com/embed/H-Uwil_2qH0?si=RaqfkC2zf7GXjLJI" allowfullscreen loading="lazy" title="JavaScript Tutorial"></iframe>
+                </div>
+                <div class="cap"><b>Видео:</b> JavaScript негіздері, айнымалылар, шартты операторлар және DOM арқылы веб-бетті қалай басқаратынымызды көріңіз.</div>
+            </div>
+        </div>
+        <div class="lessonToTest">
+          <a class="btn primary" href="tests.html#test-l6">Тестке өту</a>
+          <span class="small">(6-сабақ тесті)</span>
+        </div>
+      </details>
+    </section>
+
+  </div>
+</section>
+
+</main>
+<footer>
+  © 2026 • Теориялық сабақтар • “Web жобалау” онлайн оқулығы
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

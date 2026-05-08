@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Тапсырмалар | Web жобалау</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+    /* Практикалық тапсырма блоктарының дизайнын дұрыстау */
+    .q {
+        border-radius: 18px !important; /* Бұрыштарын дөңгелету */
+        padding: 24px !important; /* Жан-жағынан кеңістік беру (шетке тиіп тұрмауы үшін) */
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        display: flex;
+        flex-direction: column;
+        gap: 12px; /* Ішкі элементтер арасындағы қашықтық */
+        min-height: fit-content;
+    }
+    
+    .task-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 14px;
+    }
+    
+    .q .meta {
+        margin-bottom: 6px; /* Белгілер мен тақырып арасын алшақтату */
+    }
+    
+    .q h4 { 
+        margin: 0; 
+        font-size: 18px; 
+        color: var(--ink); 
+    }
+    
+    .q p.small {
+        margin: 0;
+    }
+    
+    .q ul { 
+        padding-left: 20px; 
+        margin: 0; 
+    }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Негізгі мазмұнға өту</a>
+<header>
+<div class="topbar">
+<div class="brand">
+<div aria-hidden="true" class="logo">W</div>
+<div>
+<h1>Web жобалау</h1>
+<p class="sub">Тәжірибелік тапсырмалар</p>
+</div>
+</div>
+<nav aria-label="Негізгі мәзір">
+      <a class="navlink" href="index.html">Басты бет</a>
+      <a class="navlink" href="theory.html">Теориялық сабақтар</a>
+      <a class="navlink active" href="tasks.html">Тапсырмалар</a>
+      <a class="navlink" href="tests.html">Тесттер</a>
+      <a class="navlink" href="glossary.html">Глоссарий</a>
+      <a class="navlink" href="trainer.html">Тренажер</a>
+      <a class="navlink" href="feedback.html">Кері байланыс</a>
+      <a class="navlink" href="profile.html">Профиль</a>
+      <a class="navlink" href="author.html">Автор</a>
+    </nav>
+<div class="profileContainer"></div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<h2>Тапсырмалар орталығы</h2>
+<p>
+      Теорияны іс жүзінде қолданыңыз. Төмендегі тапсырмалар қарапайымнан күрделіге қарай деңгейлерге бөлінген. 
+    </p>
+
+<div class="tipline">
+<span class="tip">📘 Мақсат: Код жазу дағдысын қалыптастыру</span>
+<span class="tip">🧩 6 Практикалық тапсырма</span>
+<span class="tip">🎮 Интерактивті ойындар</span>
+</div>
+</section>
+
+<section class="theorySplit" id="theorySplit" style="margin-top: 18px;">
+  <aside class="card theorySidebar" aria-label="Тапсырмалар мәзірі">
+    <h3>Бөлімдер</h3>
+    <p class="small">Тапсырма түрін таңдаңыз:</p>
+    <div class="topicNav">
+      <button class="topicNavBtn active" type="button" data-target="task1">Практикалық тапсырмалар</button>
+      <button class="topicNavBtn" type="button" data-target="task2">Геймификация</button>
+    </div>
+  </aside>
+
+  <div class="theoryPanels">
+    
+    <section class="card lesson foldLesson" id="task1">
+      <details class="lessonDetails" open>
+        <summary>
+          <span class="lessonSummaryTitle">Практикалық код жазу (Тренажерде орындау)</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="callout">
+            <b>Нұсқау:</b> Тапсырмаларды орындау үшін жоғарғы мәзірдегі <b>«Тренажер»</b> бетіне өтіңіз. Әр орындалған кодты іске қосып тексеріңіз.
+            </div>
+
+            <h3 style="margin-top:24px; color:var(--accent2)">А деңгейі (Жеңіл)</h3>
+            <div class="task-grid">
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(46,204,113,.15); border-color:rgba(46,204,113,.3)">Тапсырма №1</span><span class="pill">HTML</span></div>
+                    <h4>"Менің резюмем"</h4>
+                    <p class="small">Өзіңіз туралы ақпарат шығарыңыз:</p>
+                    <ul class="small">
+                        <li><code>&lt;h1&gt;</code> арқылы аты-жөніңізді жазыңыз.</li>
+                        <li><code>&lt;p&gt;</code> тегімен сүйікті ісіңіз туралы жазып, маңызды сөзді <code>&lt;mark&gt;</code> тегімен бояңыз.</li>
+                    </ul>
+                </div>
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(46,204,113,.15); border-color:rgba(46,204,113,.3)">Тапсырма №2</span><span class="pill">HTML</span></div>
+                    <h4>"Пәндер тізімі"</h4>
+                    <p class="small">Тізімдерді қолданыңыз:</p>
+                    <ul class="small">
+                        <li><code>&lt;ol&gt;</code> тегін пайдаланып, бүгінгі 3 сабақтың реттік тізімін жасаңыз.</li>
+                        <li><code>&lt;ul&gt;</code> тегімен үй тапсырмасына қажетті 3 құралды (қалам, кітап т.б.) жазыңыз.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="margin-top:30px; color:var(--accent3)">В деңгейі (Орташа)</h3>
+            <div class="task-grid">
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(245,158,11,.15); border-color:rgba(245,158,11,.3)">Тапсырма №3</span><span class="pill">HTML + CSS</span></div>
+                    <h4>"Түрлі-түсті кесте"</h4>
+                    <p class="small">Кестені безендіріңіз:</p>
+                    <ul class="small">
+                        <li>Кез келген 2х2 кесте құрыңыз.</li>
+                        <li>CSS-те <code>table { border: 2px solid #3254de; }</code> стилін қолданыңыз.</li>
+                        <li><code>th</code> тегіне <code>background-color</code> беріңіз.</li>
+                    </ul>
+                </div>
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(245,158,11,.15); border-color:rgba(245,158,11,.3)">Тапсырма №4</span><span class="pill">HTML + CSS</span></div>
+                    <h4>"Стильді карточка"</h4>
+                    <p class="small">Box Model қағидасын қолданыңыз:</p>
+                    <ul class="small">
+                        <li>Бір <code>&lt;div&gt;</code> блогын ашып, ішіне сурет пен мәтін қойыңыз.</li>
+                        <li>CSS-те осы блокқа <code>padding</code>, <code>border-radius</code> және <code>box-shadow</code> қасиеттерін беріп, әдемі карточка жасаңыз.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="margin-top:30px; color:#f87171">С деңгейі (Күрделі)</h3>
+            <div class="task-grid">
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(239,68,68,.15); border-color:rgba(239,68,68,.3)">Тапсырма №5</span><span class="pill">JS + DOM</span></div>
+                    <h4>"Түнгі режим"</h4>
+                    <p class="small">Беттің фонын өзгертіңіз:</p>
+                    <ul class="small">
+                        <li>Батырма жасап, оған <code>onclick</code> оқиғасын іліңіз.</li>
+                        <li>Басқан кезде <code>document.body.style.backgroundColor = "black"</code> болатындай функция жазыңыз.</li>
+                    </ul>
+                </div>
+                <div class="q">
+                    <div class="meta"><span class="pill" style="background:rgba(239,68,68,.15); border-color:rgba(239,68,68,.3)">Тапсырма №6</span><span class="pill">JS + Logic</span></div>
+                    <h4>"Санды санауыш"</h4>
+                    <p class="small">Логиканы іске қосыңыз:</p>
+                    <ul class="small">
+                        <li>Экранда "0" деген сан тұрсын.</li>
+                        <li>"+" батырмасын басқан сайын осы сан 1-ге артып отыруы тиіс (<code>innerText</code> арқылы).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="lessonToTest" style="margin-top: 24px;">
+              <a class="btn primary" href="trainer.html">Тренажерге өту 🚀</a>
+              <span class="small">Кодты іс жүзінде тексеру үшін</span>
+            </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="card lesson foldLesson" id="task2">
+      <details class="lessonDetails">
+        <summary>
+          <span class="lessonSummaryTitle">Геймификация (Интерактивті ойындар)</span>
+          <span class="lessonSummaryHint">Ашу / Жабу</span>
+        </summary>
+        <div class="lessonBody">
+            <div class="callout teal">
+            <b>Қалай ойнаймыз?</b> Төмендегі ойындар арқылы HTML және CSS тегтерін қайталайсыз. Егер ойын жүктелмесе, интернет байланысын тексеріңіз.
+            </div>
+
+            <div class="media-grid">
+                <figure class="figure">
+                    <figcaption class="cap"><b>Ойын №1:</b> HTML тегтерінің сәйкестігі</figcaption>
+                    <div class="ratio">
+                        <iframe src="https://learningapps.org/watch?app=18320376" style="border:0px;width:100%;height:500px" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+                    </div>
+                </figure>
+
+                <figure class="figure">
+                    <figcaption class="cap"><b>Ойын №2:</b>Web жобалау викторинасы</figcaption>
+                    <div class="ratio">
+                        <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="795" height="690" frameborder="0" src="https://www.educaplay.com/game/29030502-html_css_js.html"></iframe>
+                    </div>
+                </figure>
+            </div>
+            
+            <div class="callout" style="margin-top:15px; text-align:center">
+                Ойындарды аяқтаған соң <b>"Тесттер"</b> бөліміне өтіп, ресми ұпайыңызды алыңыз!
+            </div>
+        </div>
+      </details>
+    </section>
+
+  </div>
+</section>
+
+</main>
+<footer>
+  © 2026 • Тапсырмалар бөлімі • “Web жобалау” онлайн оқулығы
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
